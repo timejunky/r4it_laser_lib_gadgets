@@ -1,0 +1,2051 @@
+{
+  "schema": "r4it.laser_lib_gadgets.v1",
+  "gadgets": [
+    {
+      "identifier": "atomstack_m4",
+      "name": "Atomstack M4",
+      "vendor": "Atomstack",
+      "controller": "Galvo",
+      "notes": "Electronics, plastics",
+      "bed_width_mm": 70.0,
+      "bed_height_mm": 70.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "atomstack_m4::2-w-uv",
+          "name": "2 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 2.0,
+          "notes": "Portable UV galvo for plastics and PCBs.",
+          "is_default": true,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "atomstack_s_series",
+      "name": "Atomstack S20 / S30 / S40",
+      "vendor": "Atomstack",
+      "controller": "GCode",
+      "notes": "Hobby engraving, plywood, and add-on 1064 nm IR marking",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "atomstack_s_series::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "Flagship stacked-diode module.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "atomstack_s_series::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "High-power S40 Pro diode module.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "atomstack_s_series::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "R30 V2 1064 nm IR head for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "cloudray_qs_fiber",
+      "name": "Cloudray LiteMarker / QS",
+      "vendor": "Cloudray",
+      "controller": "Galvo",
+      "notes": "Fiber & MOPA galvo production heads",
+      "bed_width_mm": 200.0,
+      "bed_height_mm": 200.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "cloudray_qs_fiber::30-w-fiber",
+          "name": "30 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "Raycus / Max Q-switched fiber.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "cloudray_qs_fiber::50-w-fiber",
+          "name": "50 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 50.0,
+          "notes": "50 W high-ablation fiber.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "cloudray_qs_fiber::30-w-mopa",
+          "name": "30 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "JPT M7 MOPA head.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "cloudray_qs_fiber::60-w-mopa",
+          "name": "60 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 60.0,
+          "notes": "60 W JPT M7 MOPA head.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "epilog_fusion",
+      "name": "Epilog Fusion / Helix",
+      "vendor": "Epilog",
+      "controller": "DSP",
+      "notes": "Commercial sign production",
+      "bed_width_mm": 610.0,
+      "bed_height_mm": 305.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "epilog_fusion::60-w-co2",
+          "name": "60 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 60.0,
+          "notes": "Mid-range production tube.",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "epilog_fusion::80-w-co2",
+          "name": "80 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 80.0,
+          "notes": "High throughput configuration.",
+          "is_default": false,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "epilog_fusion::120-w-co2",
+          "name": "120 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 120.0,
+          "notes": "Maximum power option.",
+          "is_default": false,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "generic_fiber_galvo",
+      "name": "Generic fiber galvo",
+      "vendor": "Generic",
+      "controller": "Galvo",
+      "notes": "Metals, engineering plastics",
+      "bed_width_mm": 150.0,
+      "bed_height_mm": 150.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "generic_fiber_galvo::20-w-fiber",
+          "name": "20 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "Entry fiber head.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_fiber_galvo::30-w-fiber",
+          "name": "30 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "Balanced fiber option.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_fiber_galvo::50-w-fiber",
+          "name": "50 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 50.0,
+          "notes": "High-power fiber for deep engraving.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "generic_green_galvo",
+      "name": "Generic green galvo",
+      "vendor": "Generic",
+      "controller": "Galvo",
+      "notes": "Jewelry, glass, ceramics",
+      "bed_width_mm": 110.0,
+      "bed_height_mm": 110.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "generic_green_galvo::10-w-green",
+          "name": "10 W Green",
+          "laser_type": "Green Galvo",
+          "wavelength_nm": 532.0,
+          "power_watts": 10.0,
+          "notes": "Higher output green module.",
+          "is_default": true,
+          "spot_size_mm": 0.02,
+          "haz_factor": 0.35,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_green_galvo::5-w-green",
+          "name": "5 W Green",
+          "laser_type": "Green Galvo",
+          "wavelength_nm": 532.0,
+          "power_watts": 5.0,
+          "notes": "Entry green head for jewelry.",
+          "is_default": false,
+          "spot_size_mm": 0.02,
+          "haz_factor": 0.35,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "generic_mopa_fiber",
+      "name": "Generic MOPA fiber",
+      "vendor": "Generic",
+      "controller": "Galvo",
+      "notes": "Color marking on metals plus organics",
+      "bed_width_mm": 150.0,
+      "bed_height_mm": 150.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "generic_mopa_fiber::20-w-mopa",
+          "name": "20 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "Entry MOPA unit.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_mopa_fiber::30-w-mopa",
+          "name": "30 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "Balanced MOPA for colour marking.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_mopa_fiber::60-w-mopa",
+          "name": "60 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 60.0,
+          "notes": "High-power MOPA for production.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "generic_uv_galvo",
+      "name": "Generic UV galvo",
+      "vendor": "Generic",
+      "controller": "Galvo",
+      "notes": "Plastics, PCBs, ceramics",
+      "bed_width_mm": 110.0,
+      "bed_height_mm": 110.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "generic_uv_galvo::5-w-uv",
+          "name": "5 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 5.0,
+          "notes": "Production UV marking head.",
+          "is_default": true,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_uv_galvo::3-w-uv",
+          "name": "3 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 3.0,
+          "notes": "Mid-range UV option.",
+          "is_default": false,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "generic_uv_galvo::2-w-uv",
+          "name": "2 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 2.0,
+          "notes": "Compact UV module.",
+          "is_default": false,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "glowforge_series",
+      "name": "Glowforge Basic/Plus/Pro",
+      "vendor": "Glowforge",
+      "controller": "Proprietary",
+      "notes": "Consumer CO2 cutting",
+      "bed_width_mm": 495.0,
+      "bed_height_mm": 279.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "glowforge_series::45-w-co2",
+          "name": "45 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 45.0,
+          "notes": "Integrated Glowforge tube.",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "laserpecker_lp4",
+      "name": "LaserPecker LP4",
+      "vendor": "LaserPecker",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 160.0,
+      "bed_height_mm": 120.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "laserpecker_lp4::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Blue diode source.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "laserpecker_lp4::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Dual-source 1064 nm IR module for metal marking.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "laserpecker_lp5",
+      "name": "LaserPecker LP5",
+      "vendor": "LaserPecker",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 120.0,
+      "bed_height_mm": 160.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "laserpecker_lp5::20-w-fiber",
+          "name": "20 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "20 W fiber source for deep metal relief.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "laserpecker_lp5::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "20 W diode source for wood and organics.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_ezcad2_fiber",
+      "name": "EZCad2 Fiber Galvo",
+      "vendor": "BJJCZ",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 150.0,
+      "bed_height_mm": 150.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_ezcad2_fiber::fiber-head",
+          "name": "Fiber Head",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_galvo_co2",
+      "name": "EZCad2 CO2 Galvo",
+      "vendor": "BJJCZ",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 150.0,
+      "bed_height_mm": 150.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_galvo_co2::co2-galvo-head",
+          "name": "CO2 Galvo Head",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 30.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_galvo_uv",
+      "name": "EZCad2 UV Galvo",
+      "vendor": "BJJCZ",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 110.0,
+      "bed_height_mm": 110.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_galvo_uv::uv-head",
+          "name": "UV Head",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 5.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_gcode_co2",
+      "name": "Generic GCode CO2",
+      "vendor": "LightBurn",
+      "controller": "GCode",
+      "notes": "",
+      "bed_width_mm": 600.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_gcode_co2::co2-tube",
+          "name": "CO2 Tube",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 40.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_gcode_diode",
+      "name": "Generic GCode Diode",
+      "vendor": "LightBurn",
+      "controller": "GCode",
+      "notes": "",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_gcode_diode::diode-module",
+          "name": "Diode Module",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Profiles diode engravers using the LightBurn GCode driver.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_lmc_fiber",
+      "name": "LMCV4 Fiber Galvo",
+      "vendor": "LMC",
+      "controller": "Galvo",
+      "notes": "",
+      "bed_width_mm": 150.0,
+      "bed_height_mm": 150.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_lmc_fiber::fiber-head",
+          "name": "Fiber Head",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 50.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_ruida",
+      "name": "Ruida DSP Controller",
+      "vendor": "Ruida",
+      "controller": "DSP",
+      "notes": "",
+      "bed_width_mm": 700.0,
+      "bed_height_mm": 500.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_ruida::co2-tube",
+          "name": "CO2 Tube",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 80.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "lightburn_trocen",
+      "name": "Trocen AWC DSP Controller",
+      "vendor": "Trocen",
+      "controller": "DSP",
+      "notes": "",
+      "bed_width_mm": 700.0,
+      "bed_height_mm": 500.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "lightburn_trocen::co2-tube",
+          "name": "CO2 Tube",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 100.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "longer_ray5_b1",
+      "name": "Longer Ray5 / B1",
+      "vendor": "Longer",
+      "controller": "GCode",
+      "notes": "Budget LightBurn compatible units",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "longer_ray5_b1::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "B1 stacked diode module.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "longer_ray5_b1::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Ray5 engraving head.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "monport_fiber_mopa",
+      "name": "Monport GI / GA MOPA",
+      "vendor": "Monport",
+      "controller": "Galvo",
+      "notes": "Desktop fiber and MOPA engravers",
+      "bed_width_mm": 175.0,
+      "bed_height_mm": 175.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "monport_fiber_mopa::30-w-mopa",
+          "name": "30 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "30 W MOPA source.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "monport_fiber_mopa::60-w-mopa",
+          "name": "60 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 60.0,
+          "notes": "60 W MOPA for deep metal relief.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "monport_fiber_mopa::20-w-fiber",
+          "name": "20 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "20 W entry fiber head.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "omtech_mopa",
+      "name": "OMTech JPT MOPA",
+      "vendor": "OMTech",
+      "controller": "Galvo",
+      "notes": "JPT M7 MOPA galvo for deep coin relief and stainless color annealing",
+      "bed_width_mm": 200.0,
+      "bed_height_mm": 200.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "omtech_mopa::20-w-mopa",
+          "name": "20 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "Compact JPT MOPA galvo.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "omtech_mopa::30-w-mopa",
+          "name": "30 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 30.0,
+          "notes": "30 W JPT M7 MOPA source.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "omtech_mopa::60-w-mopa",
+          "name": "60 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 60.0,
+          "notes": "60 W JPT M7 MOPA for deep metal engraving.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "omtech_mopa::100-w-mopa",
+          "name": "100 W MOPA",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 100.0,
+          "notes": "100 W industrial JPT MOPA.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "ortur_lm3",
+      "name": "Ortur Laser Master 3",
+      "vendor": "Ortur",
+      "controller": "GCode",
+      "notes": "Entry-level desktop",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "ortur_lm3::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "High-power Ortur module.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "ortur_lm3::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Balanced engraving head.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_a150",
+      "name": "Snapmaker A150",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 160.0,
+      "bed_height_mm": 160.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_a150::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a150::5-w-diode",
+          "name": "5 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 5.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a150::1-6-w-diode",
+          "name": "1.6 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 1.6,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a150::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a150::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker 1064 nm IR module for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_a250",
+      "name": "Snapmaker A250",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 230.0,
+      "bed_height_mm": 250.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_a250::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a250::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a250::5-w-diode",
+          "name": "5 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 5.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a250::1-6-w-diode",
+          "name": "1.6 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 1.6,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a250::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "Requires high-power controller upgrade.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a250::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker 1064 nm IR module for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_a350t",
+      "name": "Snapmaker A350T",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 320.0,
+      "bed_height_mm": 350.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_a350t::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "High-power diode module for Snapmaker.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::5-w-diode",
+          "name": "5 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 5.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::1-6-w-diode",
+          "name": "1.6 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 1.6,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::2-w-uv",
+          "name": "2 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 2.0,
+          "notes": "Requires Snapmaker UV module.",
+          "is_default": false,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_a350t::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker 1064 nm IR module for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_artisan",
+      "name": "Snapmaker Artisan",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 400.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_artisan::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_artisan::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_artisan::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker 1064 nm IR laser module for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_ray",
+      "name": "Snapmaker Ray",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 400.0,
+      "bed_height_mm": 600.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_ray::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_ray::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "snapmaker_ray::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker 1064 nm IR laser module.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "snapmaker_uv_addon",
+      "name": "Snapmaker UV Add-on",
+      "vendor": "Snapmaker",
+      "controller": "Modular",
+      "notes": "",
+      "bed_width_mm": 320.0,
+      "bed_height_mm": 350.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "snapmaker_uv_addon::2-w-uv",
+          "name": "2 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 2.0,
+          "notes": "Snapmaker bolt-on UV head for plastics and PCBs.",
+          "is_default": true,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "thunder_laser_bolt",
+      "name": "Thunder Laser Bolt",
+      "vendor": "Thunder Laser",
+      "controller": "Galvo",
+      "notes": "Metal marking in small shops",
+      "bed_width_mm": 300.0,
+      "bed_height_mm": 200.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "thunder_laser_bolt::50-w-fiber",
+          "name": "50 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 50.0,
+          "notes": "Enclosed fiber galvo for metal marking.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "trotec_speedy",
+      "name": "Trotec Speedy / Rayjet",
+      "vendor": "Trotec",
+      "controller": "DSP",
+      "notes": "Industrial engravers",
+      "bed_width_mm": 610.0,
+      "bed_height_mm": 305.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "trotec_speedy::60-w-co2",
+          "name": "60 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 60.0,
+          "notes": "Rayjet baseline configuration.",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "trotec_speedy::80-w-co2",
+          "name": "80 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 80.0,
+          "notes": "Speedy production setup.",
+          "is_default": false,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "trotec_speedy::120-w-co2",
+          "name": "120 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 120.0,
+          "notes": "High-end Speedy configuration.",
+          "is_default": false,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_d1",
+      "name": "xTool D1 / D1 Pro",
+      "vendor": "xTool",
+      "controller": "GCode",
+      "notes": "Desktop engraving and thin cutting",
+      "bed_width_mm": 430.0,
+      "bed_height_mm": 390.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_d1::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "High-output diode head for D1 Pro.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_d1::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Baseline D1 module.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_d1::5-w-diode",
+          "name": "5 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 5.0,
+          "notes": "Entry diode module for lighter engraves.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_d1::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "xTool 1064 nm IR module for metal and plastic marking.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_f1",
+      "name": "xTool F1",
+      "vendor": "xTool",
+      "controller": "Hybrid",
+      "notes": "Portable metal and plastic marking",
+      "bed_width_mm": 115.0,
+      "bed_height_mm": 115.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_f1::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Primary diode source for organics.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_f1::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Integrated 1064 nm diode for plastic contrast and light metal marking. Power, speed, and interval only.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_f1_ultra",
+      "name": "xTool F1 Ultra",
+      "vendor": "xTool",
+      "controller": "Hybrid",
+      "notes": "Dual-source Fiber + Diode galvo engraver",
+      "bed_width_mm": 220.0,
+      "bed_height_mm": 220.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_f1_ultra::20-w-fiber",
+          "name": "20 W Fiber",
+          "laser_type": "Fiber Galvo",
+          "wavelength_nm": 1064.0,
+          "power_watts": 20.0,
+          "notes": "20 W fiber galvo for bare metal deep engraving.",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_f1_ultra::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "20 W blue diode for wood, leather, and acrylic.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_f2_ultra",
+      "name": "xTool F2 Ultra",
+      "vendor": "xTool",
+      "controller": "Hybrid",
+      "notes": "",
+      "bed_width_mm": 220.0,
+      "bed_height_mm": 220.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_f2_ultra::60-w-mopa-fiber",
+          "name": "60 W MOPA Fiber",
+          "laser_type": "MOPA Fiber",
+          "wavelength_nm": 1064.0,
+          "power_watts": 60.0,
+          "notes": "",
+          "is_default": true,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_f2_ultra::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "Integrated diode module for organics.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_p2",
+      "name": "xTool P2",
+      "vendor": "xTool",
+      "controller": "DSP",
+      "notes": "Large format cutting, signage",
+      "bed_width_mm": 600.0,
+      "bed_height_mm": 305.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_p2::55-w-co2",
+          "name": "55 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 55.0,
+          "notes": "Large gantry CO2 tube.",
+          "is_default": true,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "xtool_s1",
+      "name": "xTool S1",
+      "vendor": "xTool",
+      "controller": "Hybrid",
+      "notes": "Enclosed gantry with swappable 450 nm Diode and 1064 nm IR heads",
+      "bed_width_mm": 498.0,
+      "bed_height_mm": 319.0,
+      "sources": [
+        "typeforge",
+        "lasermorph"
+      ],
+      "modules": [
+        {
+          "module_id": "xtool_s1::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "High-power enclosed diode module.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_s1::20-w-diode",
+          "name": "20 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 20.0,
+          "notes": "Balanced S1 diode head.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_s1::10-w-diode",
+          "name": "10 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 10.0,
+          "notes": "Fine-spot diode head.",
+          "is_default": false,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        },
+        {
+          "module_id": "xtool_s1::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "Swappable 1064 nm IR head for metal and plastic marking.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ]
+        }
+      ]
+    }
+  ]
+}

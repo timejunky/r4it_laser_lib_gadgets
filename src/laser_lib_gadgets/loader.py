@@ -1,0 +1,49 @@
+"""Load the consolidated gadget catalog."""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Any
+
+
+SCHEMA = "r4it.laser_lib_gadgets.v1"
+
+
+def catalog_path() -> Path:
+    """Return the gadgets JSON path from env, freeze bundle, or this repository."""
+
+    env = os.environ.get("R4IT_LASER_LIB_GADGETS", "").strip()
+    if env:
+        path = Path(env)
+        if path.is_file():
+            return path
+        nested = path / "data" / "gadgets.json"
+        if nested.is_file():
+            return nested
+    meipass = getattr(sys, "_MEIPASS", None)
+    if meipass:
+        frozen = Path(meipass) / "r4it_laser_lib_gadgets" / "data" / "gadgets.json"
+        if frozen.is_file():
+            return frozen
+    here = Path(__file__).resolve()
+    for parent in here.parents:
+        candidate = parent / "data" / "gadgets.json"
+        if candidate.is_file():
+            return candidate
+        nested = parent / "r4it_laser_lib_gadgets" / "data" / "gadgets.json"
+        if nested.is_file():
+            return nested
+    raise FileNotFoundError("r4it_laser_lib_gadgets data/gadgets.json")
+
+
+def load_gadgets() -> list[dict[str, Any]]:
+    """Return gadget rows from the shared catalog."""
+
+    payload = json.loads(catalog_path().read_text(encoding="utf-8"))
+    gadgets = payload.get("gadgets", [])
+    if not isinstance(gadgets, list):
+        raise ValueError("gadgets.json gadgets must be a list")
+    return gadgets

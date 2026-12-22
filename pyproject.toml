@@ -1,0 +1,21 @@
+[project]
+name = "laser-lib-gadgets"
+version = "0.1.0"
+description = "Shared laser gadget and module catalog for TypeForge, LaserMorph, and LazyLaserBrain."
+requires-python = ">=3.12"
+authors = [{name = "R4IT", email = "info@ready-4-it.com"}]
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+laser_lib_gadgets = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
