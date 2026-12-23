@@ -8,7 +8,6 @@ import sys
 from pathlib import Path
 from typing import Any
 
-
 SCHEMA = "r4it.laser_lib_gadgets.v1"
 
 
@@ -29,10 +28,11 @@ def catalog_path() -> Path:
         if frozen.is_file():
             return frozen
     here = Path(__file__).resolve()
+    library_root = here.parents[2]
+    candidate = library_root / "data" / "gadgets.json"
+    if candidate.is_file():
+        return candidate
     for parent in here.parents:
-        candidate = parent / "data" / "gadgets.json"
-        if candidate.is_file():
-            return candidate
         nested = parent / "r4it_laser_lib_gadgets" / "data" / "gadgets.json"
         if nested.is_file():
             return nested
