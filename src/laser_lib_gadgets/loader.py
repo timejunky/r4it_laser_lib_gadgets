@@ -39,11 +39,28 @@ def catalog_path() -> Path:
     raise FileNotFoundError("r4it_laser_lib_gadgets data/gadgets.json")
 
 
+def load_catalog() -> dict[str, Any]:
+    """Return the gadgets catalog payload."""
+
+    payload = json.loads(catalog_path().read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("gadgets.json must be an object")
+    return payload
+
+
 def load_gadgets() -> list[dict[str, Any]]:
     """Return gadget rows from the shared catalog."""
 
-    payload = json.loads(catalog_path().read_text(encoding="utf-8"))
-    gadgets = payload.get("gadgets", [])
+    gadgets = load_catalog().get("gadgets", [])
     if not isinstance(gadgets, list):
         raise ValueError("gadgets.json gadgets must be a list")
     return gadgets
+
+
+def load_module_profiles() -> list[dict[str, Any]]:
+    """Return shared module class profiles."""
+
+    profiles = load_catalog().get("module_profiles", [])
+    if not isinstance(profiles, list):
+        raise ValueError("gadgets.json module_profiles must be a list")
+    return profiles

@@ -2,7 +2,7 @@
 
 Shared laser gadget and module catalog. TypeForge, LaserMorph, and LazyLaserBrain embed this repository as a git submodule.
 
-The catalog lives in `data/gadgets.json`. Consumers read it through `laser_lib_gadgets.load_gadgets()`.
+The catalog lives in `data/gadgets.json`. Consumers read gadgets through `laser_lib_gadgets.load_gadgets()` and module class physics through `laser_lib_gadgets.module_capability()`.
 
 Install the library as a git submodule in the consumer project root:
 
